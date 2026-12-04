@@ -246,4 +246,4 @@ because they cannot draft formal complaints citing valid provisions.
 
 Prototype corpus — not legal advice. Verify at indiacode.nic.in before filing.
 
-Built for **Unleash LLM Innovation Challenge 2026** · YuvAI Initiative · Meta + IndiaAI (MeitY) + AICTE
+Built for **Unleash LLM Innovation Challenge 2026** · YuvAI Initiative · Meta + IndiaAI (MeitY) + AICTE.
